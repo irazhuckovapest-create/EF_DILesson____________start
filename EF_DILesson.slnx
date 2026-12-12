@@ -1,4 +1,6 @@
 <Solution>
-  <Project Path="domein/domein.csproj" Id="644ac0b4-1566-473a-9ed5-5f595ca12fde" />
-  <Project Path="EF_DILesson/EF_DILesson.csproj" />
+  <Project Path="BLL/BLL.csproj" Id="3af6f31e-1e55-4c5e-bc96-a36c4ba1277f" />
+  <Project Path="DLL/DLL.csproj" Id="621bf599-a2a2-4837-adcd-ee2cd1a1207d" />
+  <Project Path="domein/domein.csproj" DisplayName="Domein" Id="644ac0b4-1566-473a-9ed5-5f595ca12fde" />
+  <Project Path="EF_DILesson/UI.csproj" />
 </Solution>

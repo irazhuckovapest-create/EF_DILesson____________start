@@ -74,7 +74,7 @@ app.UseSwaggerUI(o => o.SwaggerEndpoint("/openapi/v1.json", "MovieApi"));
 using (var scope = app.Services.CreateScope())
 {
     var context = scope.ServiceProvider.GetRequiredService<AppDbContext>();
-    context.Database.Migrate();
+   context.Database.Migrate();
 
     if (!context.Films.Any())
     {
